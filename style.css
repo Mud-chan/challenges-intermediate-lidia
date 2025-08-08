@@ -1,0 +1,1021 @@
+html{
+    overflow-x: hidden;
+}
+    
+.landing-page {
+  background-color: #ffffff;
+  display: grid;
+  justify-items: center;
+  align-items: start;
+  width: 100vw;
+  min-height: 100vh;
+  height: 100%;
+}
+
+.landing-page .div {
+  background-color: #ffffff;
+  overflow: hidden;
+  width: 100%;
+  height: 4904px;
+  position: relative;
+}
+
+.landing-page .footer {
+  position: absolute;
+  width: 1442px;
+  height: 361px;
+  top: 4543px;
+  left: 0;
+  background-color: transparent;
+}
+
+.landing-page .overlap-group {
+  position: absolute;
+  width: 1640px;
+  height: 119px;
+  top: 242px;
+  left: 0;
+  right: 0;
+  background-color: var(--primary);
+}
+
+.landing-page .text-wrapper {
+  position: absolute;
+  top: 51px;
+  left: 610px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.landing-page .slogan {
+  position: absolute;
+  width: 160px;
+  height: 114px;
+  top: 0;
+  left: 942px;
+}
+
+.landing-page .text-wrapper-2 {
+  position: absolute;
+  top: 89px;
+  left: 0;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: #000000;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.landing-page .text-wrapper-3 {
+  position: absolute;
+  top: 0;
+  left: 37px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.landing-page .social-media {
+  position: absolute;
+  width: 151px;
+  height: 122px;
+  top: 0;
+  left: 646px;
+}
+
+.landing-page .socmeds {
+  position: absolute;
+  width: 149px;
+  height: 40px;
+  top: 82px;
+  left: 0;
+}
+
+.landing-page .text-wrapper-4 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.landing-page .logo {
+  position: absolute;
+  width: 250px;
+  height: 148px;
+  top: 0;
+  left: 296px;
+}
+
+.landing-page .logo-text-black {
+  position: absolute;
+  width: 248px;
+  height: 93px;
+  top: 55px;
+  left: 0;
+  object-fit: cover;
+}
+
+.landing-page .text-wrapper-5 {
+  position: absolute;
+  top: 0;
+  left: 52px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.landing-page .location {
+  position: absolute;
+  width: 1200px;
+  height: 593px;
+  top: 3710px;
+  left: 120px;
+}
+
+.landing-page .img {
+  position: absolute;
+  width: 1320px;
+  height: 525px;
+  top: 158px;
+  left: -60px;
+}
+
+.landing-page .title {
+  position: absolute;
+  width: 582px;
+  height: 98px;
+  top: 0;
+  left: 1px;
+}
+
+.landing-page .p {
+  position: absolute;
+  top: 33px;
+  left: 0;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 400;
+  color: #000000;
+  font-size: 48px;
+  letter-spacing: 0.48px;
+  line-height: 65px;
+  white-space: nowrap;
+}
+
+.landing-page .span {
+  font-weight: 700;
+  letter-spacing: 0.23px;
+}
+
+.landing-page .text-wrapper-6 {
+  font-weight: 800;
+  letter-spacing: 0.23px;
+}
+
+.landing-page .text-wrapper-7 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 800;
+  color: var(--primary);
+  font-size: 18px;
+  letter-spacing: 1.71px;
+  line-height: normal;
+}
+
+.landing-page .reviews {
+  position: absolute;
+  width: 1200px;
+  height: 643px;
+  top: 2867px;
+  left: 120px;
+}
+
+.landing-page .reviewers {
+  position: absolute;
+  width: 1200px;
+  height: 455px;
+  top: 188px;
+  left: 0;
+}
+
+.landing-page .wahyu-amirulloh {
+  position: absolute;
+  width: 372px;
+  height: 455px;
+  top: 0;
+  left: 834px;
+}
+
+.landing-page .overlap-group-2 {
+  position: relative;
+  width: 366px;
+  height: 455px;
+  background-color: #ffffff;
+  border: 1px solid;
+  border-color: var(--border);
+  box-shadow:
+    0px 2.77px 2.21px #00000005, 0px 6.65px 5.32px #00000007, 0px 12.52px 10.02px #00000009, 0px 22.34px 17.87px #0000000b, 0px 41.78px 33.42px #0000000d, 0px 100px 80px #00000012;
+}
+
+.landing-page .text-wrapper-8 {
+  position: absolute;
+  top: 378px;
+  left: 124px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: var(--heading);
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0.20px;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.landing-page .text-wrapper-9 {
+  position: absolute;
+  top: 333px;
+  left: 118px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: #23a6f0;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0.20px;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.landing-page .immersive {
+  position: absolute;
+  top: 218px;
+  left: 58px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: var(--desc);
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0.20px;
+  line-height: 30px;
+}
+
+.landing-page .cover {
+  position: absolute;
+  width: 149px;
+  height: 149px;
+  top: 39px;
+  left: 108px;
+  background-image: url(https://c.animaapp.com/2ZVl9CJN/img/cover@2x.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.landing-page .muhammad-alfian {
+  position: absolute;
+  width: 372px;
+  height: 455px;
+  top: 0;
+  left: 417px;
+}
+
+.landing-page .text-wrapper-10 {
+  position: absolute;
+  top: 378px;
+  left: 121px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: var(--heading);
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0.20px;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.landing-page .text-wrapper-11 {
+  position: absolute;
+  top: 333px;
+  left: 113px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: #23a6f0;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0.20px;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.landing-page .thought-provoking {
+  position: absolute;
+  top: 218px;
+  left: 59px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: var(--desc);
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0.20px;
+  line-height: 30px;
+}
+
+.landing-page .cover-2 {
+  position: absolute;
+  width: 149px;
+  height: 149px;
+  top: 39px;
+  left: 107px;
+  background-image: url(https://c.animaapp.com/2ZVl9CJN/img/cover-1@2x.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.landing-page .ahmad-saugi {
+  position: absolute;
+  width: 372px;
+  height: 455px;
+  top: 0;
+  left: 0;
+}
+
+.landing-page .text-wrapper-12 {
+  position: absolute;
+  top: 378px;
+  left: 118px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: var(--heading);
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0.20px;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.landing-page .text-wrapper-13 {
+  position: absolute;
+  top: 333px;
+  left: 131px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: #23a6f0;
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0.20px;
+  line-height: 30px;
+  white-space: nowrap;
+}
+
+.landing-page .engaging-plot-vivid {
+  position: absolute;
+  top: 218px;
+  left: 57px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: var(--desc);
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0.20px;
+  line-height: 30px;
+}
+
+.landing-page .profile {
+  position: absolute;
+  width: 149px;
+  height: 149px;
+  top: 39px;
+  left: 107px;
+  background-image: url(https://c.animaapp.com/2ZVl9CJN/img/cover-2@2x.png);
+  background-size: cover;
+  background-position: 50% 50%;
+}
+
+.landing-page .title-2 {
+  width: 531px;
+  height: 98px;
+  left: 1px;
+  position: absolute;
+  top: 0;
+}
+
+.landing-page .services {
+  position: absolute;
+  width: 1200px;
+  height: 1126px;
+  top: 1541px;
+  left: 120px;
+}
+
+.landing-page .row {
+  width: 1200px;
+  top: 727px;
+  position: absolute;
+  height: 399px;
+  left: 0;
+}
+
+.landing-page .right {
+  position: absolute;
+  width: 600px;
+  height: 399px;
+  top: 0;
+  left: 600px;
+}
+
+.landing-page .img-2 {
+  position: absolute;
+  width: 720px;
+  height: 519px;
+  top: -30px;
+  left: -60px;
+  object-fit: cover;
+}
+
+.landing-page .left {
+  position: absolute;
+  width: 419px;
+  height: 375px;
+  top: 0;
+  left: 0;
+}
+
+.landing-page .desc {
+  position: absolute;
+  width: 423px;
+  height: 255px;
+  top: 120px;
+  left: 0;
+}
+
+.landing-page .text-wrapper-14 {
+  position: absolute;
+  top: 135px;
+  left: 0;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: var(--desc);
+  font-size: 16px;
+  letter-spacing: 0.32px;
+  line-height: 30px;
+}
+
+.landing-page .text-wrapper-15 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: var(--desc);
+  font-size: 16px;
+  letter-spacing: 0.32px;
+  line-height: 30px;
+}
+
+.landing-page .quick-book-rentals-wrapper {
+  width: 420px;
+  height: 80px;
+  left: 0;
+  position: absolute;
+  top: 0;
+}
+
+.landing-page .div-2 {
+  position: absolute;
+  top: 0;
+  left: 0;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: transparent;
+  font-size: 32px;
+  letter-spacing: 0.64px;
+  line-height: normal;
+}
+
+.landing-page .text-wrapper-16 {
+  color: #000000;
+  letter-spacing: 0.20px;
+}
+
+.landing-page .text-wrapper-17 {
+  color: #4475f2;
+  letter-spacing: 0.20px;
+}
+
+.landing-page .row-2 {
+  width: 1136px;
+  top: 188px;
+  position: absolute;
+  height: 399px;
+  left: 0;
+}
+
+.landing-page .right-2 {
+  width: 411px;
+  height: 345px;
+  left: 725px;
+  position: absolute;
+  top: 0;
+}
+
+.landing-page .desc-2 {
+  position: absolute;
+  width: 415px;
+  height: 225px;
+  top: 120px;
+  left: 0;
+}
+
+.landing-page .rent-your-favorite-wrapper {
+  width: 378px;
+  height: 80px;
+  left: 0;
+  position: absolute;
+  top: 0;
+}
+
+.landing-page .service-wrapper {
+  height: 399px;
+  left: 0;
+  position: absolute;
+  width: 600px;
+  top: 0;
+}
+
+.landing-page .title-3 {
+  width: 573px;
+  height: 98px;
+  left: 0;
+  position: absolute;
+  top: 0;
+}
+
+.landing-page .features {
+  position: absolute;
+  width: 1199px;
+  height: 458px;
+  top: 883px;
+  left: 120px;
+}
+
+.landing-page .wishlist {
+  position: absolute;
+  width: 285px;
+  height: 270px;
+  top: 188px;
+  left: 918px;
+}
+
+.landing-page .overlap-group-3 {
+  position: relative;
+  width: 281px;
+  height: 300px;
+  top: -30px;
+}
+
+.landing-page .curate-your-literary {
+  position: absolute;
+  width: 281px;
+  top: 210px;
+  left: 0;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: var(--desc);
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0.32px;
+  line-height: 30px;
+}
+
+.landing-page .text-wrapper-18 {
+  position: absolute;
+  top: 152px;
+  left: 59px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0.48px;
+  line-height: normal;
+}
+
+.landing-page .icon {
+  position: absolute;
+  width: 222px;
+  height: 222px;
+  top: 0;
+  left: 30px;
+}
+
+.landing-page .review {
+  position: absolute;
+  width: 270px;
+  height: 270px;
+  top: 188px;
+  left: 467px;
+}
+
+.landing-page .overlap {
+  position: relative;
+  width: 266px;
+  height: 300px;
+  top: -30px;
+}
+
+.landing-page .text-wrapper-19 {
+  position: absolute;
+  top: 210px;
+  left: 0;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 500;
+  color: var(--desc);
+  font-size: 16px;
+  text-align: center;
+  letter-spacing: 0.32px;
+  line-height: 30px;
+}
+
+.landing-page .text-wrapper-20 {
+  position: absolute;
+  top: 152px;
+  left: 55px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0.48px;
+  line-height: normal;
+}
+
+.landing-page .icon-2 {
+  left: 22px;
+  position: absolute;
+  width: 222px;
+  height: 222px;
+  top: 0;
+}
+
+.landing-page .search {
+  position: absolute;
+  width: 285px;
+  height: 270px;
+  top: 188px;
+  left: 0;
+}
+
+.landing-page .text-wrapper-21 {
+  position: absolute;
+  top: 152px;
+  left: 64px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 700;
+  color: #000000;
+  font-size: 24px;
+  text-align: center;
+  letter-spacing: 0.48px;
+  line-height: normal;
+}
+
+.landing-page .icon-3 {
+  left: 29px;
+  position: absolute;
+  width: 222px;
+  height: 222px;
+  top: 0;
+}
+
+.landing-page .title-4 {
+  width: 530px;
+  height: 98px;
+  left: 0;
+  position: absolute;
+  top: 0;
+}
+
+.landing-page .overlap-2 {
+  position: absolute;
+  width: 1320px;
+  height: 713px;
+  top: 0;
+  left: 120px;
+}
+
+.landing-page .overlap-wrapper {
+  position: absolute;
+  width: 720px;
+  height: 713px;
+  top: 0;
+  left: 700px;
+}
+
+.landing-page .overlap-3 {
+  position: relative;
+  width: 780px;
+  height: 803px;
+  left: -60px;
+}
+
+.landing-page .cover-3 {
+  position: absolute;
+  width: 733px;
+  height: 803px;
+  top: 0;
+  left: 47px;
+}
+
+.landing-page .cover-4 {
+  position: absolute;
+  width: 780px;
+  height: 803px;
+  top: 0;
+  left: 0;
+}
+
+.landing-page .hero {
+  position: absolute;
+  width: 1200px;
+  height: 516px;
+  top: 167px;
+  left: 0;
+}
+
+.landing-page .overlap-4 {
+  position: relative;
+  height: 516px;
+}
+
+.landing-page .overlap-group-wrapper {
+  height: 516px;
+  left: 600px;
+  position: absolute;
+  width: 600px;
+  top: 0;
+}
+
+.landing-page .overlap-5 {
+  position: relative;
+  width: 660px;
+  height: 576px;
+  top: -15px;
+  left: -30px;
+}
+
+.landing-page .overlap-6 {
+  position: absolute;
+  width: 352px;
+  height: 456px;
+  top: 120px;
+  left: 308px;
+}
+
+.landing-page .the-midnight-library {
+  position: absolute;
+  width: 210px;
+  height: 288px;
+  top: 0;
+  left: 142px;
+  object-fit: cover;
+}
+
+.landing-page .the-visual-MBA {
+  position: absolute;
+  width: 168px;
+  height: 223px;
+  top: 233px;
+  left: 0;
+  object-fit: cover;
+}
+
+.landing-page .overlap-group-4 {
+  position: absolute;
+  width: 439px;
+  height: 566px;
+  top: 0;
+  left: 0;
+}
+
+.landing-page .talking-to-strangers {
+  position: absolute;
+  width: 203px;
+  height: 274px;
+  top: 0;
+  left: 236px;
+}
+
+.landing-page .dompet-ayah-sepatu {
+  position: absolute;
+  width: 269px;
+  height: 362px;
+  top: 204px;
+  left: 0;
+  object-fit: cover;
+}
+
+.landing-page .right-3 {
+  width: 604px;
+  height: 511px;
+  left: 0;
+  position: absolute;
+  top: 0;
+}
+
+.landing-page .CTA {
+  all: unset;
+  box-sizing: border-box;
+  position: absolute;
+  width: 202px;
+  height: 60px;
+  top: 451px;
+  left: 0;
+}
+
+.landing-page .div-wrapper {
+  position: relative;
+  width: 200px;
+  height: 60px;
+  background-color: var(--primary);
+  border-radius: 10px;
+  box-shadow: var(--bold-shadow-primary);
+}
+
+.landing-page .text-wrapper-22 {
+  position: absolute;
+  top: 18px;
+  left: 54px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 700;
+  color: #ffffff;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 25px;
+  white-space: nowrap;
+}
+
+.landing-page .search-review-your {
+  position: absolute;
+  width: 600px;
+  top: 0;
+  left: 0;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 800;
+  color: transparent;
+  font-size: 76px;
+  letter-spacing: -3.04px;
+  line-height: 89px;
+}
+
+.landing-page .text-wrapper-23 {
+  color: #181e4b;
+  letter-spacing: -2.31px;
+}
+
+.landing-page .text-wrapper-24 {
+  color: #4475f2;
+  letter-spacing: -2.31px;
+  text-decoration: underline;
+}
+
+.landing-page .text-wrapper-25 {
+  color: #4475f2;
+  letter-spacing: -2.31px;
+}
+
+.landing-page .embark-on-a-literary {
+  position: absolute;
+  top: 297px;
+  left: 0;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 400;
+  color: var(--desc);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 30px;
+}
+
+.landing-page .navbar {
+  position: absolute;
+  width: 1200px;
+  height: 43px;
+  top: 70px;
+  left: 0;
+}
+
+.landing-page .buttons {
+  all: unset;
+  box-sizing: border-box;
+  position: absolute;
+  width: 137px;
+  height: 43px;
+  top: 0;
+  left: 1063px;
+}
+
+.landing-page .login {
+  width: 139px;
+  height: 43px;
+}
+
+.landing-page .overlap-group-5 {
+  position: relative;
+  width: 137px;
+  height: 43px;
+  background-color: #ffffff;
+  border-radius: 10px;
+}
+
+.landing-page .text-wrapper-26 {
+  position: absolute;
+  top: 9px;
+  left: 47px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 700;
+  color: var(--heading);
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 25px;
+  white-space: nowrap;
+}
+
+.landing-page .menu {
+  display: flex;
+  width: 329px;
+  align-items: flex-start;
+  gap: 40px;
+  position: absolute;
+  top: 12px;
+  left: 204px;
+}
+
+.landing-page .item {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.landing-page .text-wrapper-27 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 400;
+  color: var(--link-active);
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.landing-page .text-wrapper-28 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 400;
+  color: var(--link-unactive);
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.landing-page .text-wrapper-29 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1.00px;
+  font-family: "Plus Jakarta Sans", Helvetica;
+  font-weight: 400;
+  color: var(--lighttext);
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.landing-page .logo-2 {
+  position: absolute;
+  width: 79px;
+  height: 28px;
+  top: 7px;
+  left: 0;
+}
